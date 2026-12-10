@@ -8,7 +8,7 @@
 ## Versions
  - nextcloud: 35.0.3
  - notify_push: 1.4.2
- - supercronic: 0.2.51
+ - supercronic: 0.2.52
 
 ## How to install
 ### Copy example files
