@@ -6,7 +6,7 @@
  - use [supercronic](https://github.com/aptible/supercronic) as cron
 
 ## Versions
- - nextcloud: 35.0.3
+ - nextcloud: 35.0.4
  - notify_push: 1.4.2
  - supercronic: 0.2.52
 

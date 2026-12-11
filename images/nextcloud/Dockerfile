@@ -1,4 +1,4 @@
-ARG NEXTCLOUD_VERSION="35.0.3"
+ARG NEXTCLOUD_VERSION="35.0.4"
 ARG NOTIFYPUSH_VERSION="1.4.2"
 ARG SUPERCRONIC_VERSION="0.2.52"
 
@@ -31,7 +31,7 @@ RUN --mount=type=cache,target=/var/cache/apt,sharing=locked \
         jq \
         inotify-tools \
     ; \
-    apt autoclean; \
+    apt-get autoclean; \
     rm /etc/apt/apt.conf.d/keep-cache; \
     mv /tmp/docker-clean /etc/apt/apt.conf.d/docker-clean;
 
